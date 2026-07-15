@@ -11,7 +11,7 @@ import {
   findCell,
   isWalkable,
 } from '../data/maze';
-import { MOBS, MobDef } from '../data/mobs';
+import { MOBS, type MobDef } from '../data/mobs';
 
 export type HitRecord = { emoji: string; label: string; tip: string };
 
