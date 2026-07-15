@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fredoka", system-ui, sans-serif;
+  --font-sans: "Nunito", system-ui, sans-serif;
+  --color-moss: #3d6b4f;
+  --color-leaf: #6fbf73;
+  --color-path: #f3e6c8;
+  --color-bark: #5c4033;
+  --color-sky: #dff3e8;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: #e8f6ec;
+  color: #1f3d2a;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
